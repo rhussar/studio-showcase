@@ -20,6 +20,15 @@ Watch for the black, silent ending. It’s the kind of export issue Studio flags
 
 The screenshots come from Studio’s desktop test fixtures. Studio is built with Next.js, TypeScript, and FFmpeg. The dotted mark in the timeline uses Matrix Orb from [Rare UI](https://rareui.com), copyright © 2026 Swami Malode.
 
+## Copy a prompt for your coding agent
+
+```text
+Clone https://github.com/rhussar/studio-showcase and run the
+README's FFmpeg checks on sample/review-clip.mp4. Tell me the
+first black and silent timestamps, what each check measures, and
+how they match the contact sheet. Use the public sample files.
+```
+
 ## Run locally
 
 You’ll need **FFmpeg**. Clone the showcase and run the same two checks on its sample clip.
@@ -33,16 +42,3 @@ ffmpeg -hide_banner -i sample/review-clip.mp4 \
 ```
 
 Look for `black_start` and `silence_start` at about **5.2 seconds**.
-
-## Use a coding agent
-
-<details>
-<summary><strong>Show the setup prompt</strong></summary>
-
-```text
-Clone https://github.com/rhussar/studio-showcase and run the README's FFmpeg checks on sample/review-clip.mp4.
-Tell me the first black and silent timestamps, what each check measures, and how they match the contact sheet.
-Use the public sample files.
-```
-
-</details>
