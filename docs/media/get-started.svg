@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="201" height="40" viewBox="0 0 201 40" role="img" aria-labelledby="label">
+  <title id="label">Play the sample clip</title>
+  <rect width="201" height="40" rx="8" fill="#153caa"/>
+  <rect width="201" height="38" rx="8" fill="#1d4ed8"/>
+  <g transform="translate(15 11)"><path d="M5 2.75v10.5L13 8z" fill="#dbeafe"/></g>
+  <text x="40" y="24.5" fill="#fff" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15" font-weight="650">Play the sample clip</text>
+</svg>

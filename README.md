@@ -6,7 +6,7 @@ Review footage, compare cuts, and catch export problems in one video editing wor
 
 ## Get started
 
-**[Play the six-second sample clip](sample/review-clip.mp4)**
+[![Play the sample clip](docs/media/get-started.svg)](sample/review-clip.mp4)
 
 Watch for the black, silent ending. It’s the kind of export issue Studio flags. This public showcase includes the sample footage and review screens. The full app is private.
 
@@ -36,8 +36,13 @@ Look for `black_start` and `silence_start` at about **5.2 seconds**.
 
 ## Use a coding agent
 
+<details>
+<summary><strong>Show the setup prompt</strong></summary>
+
 ```text
 Clone https://github.com/rhussar/studio-showcase and run the README's FFmpeg checks on sample/review-clip.mp4.
 Tell me the first black and silent timestamps, what each check measures, and how they match the contact sheet.
 Use the public sample files.
 ```
+
+</details>
